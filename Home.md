@@ -1,2 +1,2 @@
-# `Uniuse-rbx` [`_v0.1.0_`]
+# `Uniuse-rbx` [`v0.1.0`]
 
